@@ -1,1 +1,58 @@
-<!doctype html><html lang="te"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RBVRR Karimnagar Elections</title><link rel="stylesheet" href="css/style.css"></head><body><header><div class="nav"><a class="brand" href="index.html">RBVRR</a><nav id="nav"><a href="index.html" data-i18n="home">హోమ్</a><a href="index.html#candidates" data-i18n="candidates">మా అభ్యర్థులు</a><a href="voters.html" data-i18n="voters">ఓటరు జాబితా</a><a href="index.html#election" data-i18n="election">ఎన్నికల సమాచారం</a><a href="index.html#about" data-i18n="about">మా గురించి</a><a href="index.html#contact" data-i18n="contact">సంప్రదించండి</a></nav><div class="language" aria-label="Language">🌐 <button data-lang="te">తెలుగు</button><span>|</span><button data-lang="en">English</button></div><button class="menu" aria-controls="nav" aria-expanded="false" data-i18n="menu">మెను</button></div></header><main class="wrap voter"><h1 data-i18n="searchTitle">ఓటరు జాబితాలో వెతకండి</h1><form id="search-form"><label for="query"><span data-i18n="search">వెతకండి</span></label><input id="query" type="search" autocomplete="off" data-i18n-placeholder="placeholder"><div class="actions"><button class="cta" type="submit" data-i18n="search">వెతకండి</button><button type="button" id="clear" data-i18n="clear">తొలగించండి</button></div></form><p id="status" role="status"></p><div class="table-wrap" hidden id="table-wrap"><table><thead><tr><th scope="col" data-i18n="serial">క్రమ సంఖ్య</th><th scope="col" data-i18n="memberId">సభ్యత్వ గుర్తింపు సంఖ్య</th><th scope="col" data-i18n="memberName">సభ్యుని పేరు</th><th scope="col" data-i18n="relation">తండ్రి / భర్త పేరు</th><th scope="col" data-i18n="address">నివాస చిరునామా</th><th scope="col" data-i18n="cell">మొబైల్ నంబర్</th></tr></thead><tbody id="results"></tbody></table></div><p class="privacy-note" data-i18n="privacyText"></p></main><footer><span data-i18n="footer">RBVRR కరీంనగర్ ఎన్నికలు</span> · <a href="index.html#privacy" data-i18n="privacy">గోప్యతా విధానం</a></footer><script type="module" src="js/voters.js"></script></body></html>
+<!doctype html>
+<html lang="te">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>RBVRR Karimnagar Elections</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/voter-print.css">
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="index.html">RBVRR</a>
+      <nav id="nav">
+        <a href="index.html" data-i18n="home">హోమ్</a>
+        <a href="index.html#candidates" data-i18n="candidates">మా అభ్యర్థులు</a>
+        <a href="voters.html" data-i18n="voters">ఓటరు జాబితా</a>
+        <a href="index.html#election" data-i18n="election">ఎన్నికల సమాచారం</a>
+        <a href="index.html#about" data-i18n="about">మా గురించి</a>
+        <a href="index.html#contact" data-i18n="contact">సంప్రదించండి</a>
+      </nav>
+      <div class="language" aria-label="Language">🌐 <button data-lang="te">తెలుగు</button><span>|</span><button data-lang="en">English</button></div>
+      <button class="menu" aria-controls="nav" aria-expanded="false" data-i18n="menu">మెను</button>
+    </div>
+  </header>
+  <main class="wrap voter">
+    <h1 data-i18n="searchTitle">ఓటరు జాబితాలో వెతకండి</h1>
+    <form id="search-form">
+      <label for="query"><span data-i18n="search">వెతకండి</span></label>
+      <input id="query" type="search" autocomplete="off" data-i18n-placeholder="placeholder">
+      <div class="actions">
+        <button class="cta" type="submit" data-i18n="search">వెతకండి</button>
+        <button type="button" id="clear" data-i18n="clear">తొలగించండి</button>
+      </div>
+    </form>
+    <p id="status" role="status"></p>
+    <div class="table-wrap" hidden id="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col" data-i18n="serial">క్రమ సంఖ్య</th>
+            <th scope="col" data-i18n="memberId">సభ్యత్వ గుర్తింపు సంఖ్య</th>
+            <th scope="col" data-i18n="memberName">సభ్యుని పేరు</th>
+            <th scope="col" data-i18n="relation">తండ్రి / భర్త పేరు</th>
+            <th scope="col" data-i18n="address">నివాస చిరునామా</th>
+            <th scope="col" data-i18n="cell">మొబైల్ నంబర్</th>
+            <th scope="col" data-i18n="print">ముద్రించండి</th>
+          </tr>
+        </thead>
+        <tbody id="results"></tbody>
+      </table>
+    </div>
+    <p class="privacy-note" data-i18n="privacyText"></p>
+  </main>
+  <footer><span data-i18n="footer">RBVRR కరీంనగర్ ఎన్నికలు</span> · <a href="index.html#privacy" data-i18n="privacy">గోప్యతా విధానం</a></footer>
+  <script type="module" src="js/voters.js"></script>
+</body>
+</html>

@@ -123,6 +123,22 @@
     "te": "మొబైల్ నంబర్",
     "en": "Cell No."
   },
+  "print": {
+    "te": "ముద్రించండి",
+    "en": "Print"
+  },
+  "receiptTitle": {
+    "te": "ఓటరు వివరాలు",
+    "en": "Voter Details"
+  },
+  "printFooter": {
+    "te": "సమాచార ప్రయోజనం కోసం మాత్రమే. ఇది అధికారిక ఓటరు గుర్తింపు పత్రం కాదు.",
+    "en": "For information only. This is not an official voter identification document."
+  },
+  "printError": {
+    "te": "ముద్రణ ప్రారంభించలేకపోయాం. మళ్లీ ప్రయత్నించండి.",
+    "en": "Could not start printing. Please try again."
+  },
   "search": {
     "te": "వెతకండి",
     "en": "Search"

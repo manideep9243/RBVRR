@@ -1,0 +1,161 @@
+:root {
+  --thermal-paper-width: 58mm;
+  --thermal-content-width: 48mm;
+}
+
+#print-receipt {
+  display: none;
+}
+
+.print-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 42px;
+  padding: 8px 12px;
+  border: 1px solid #a98b60;
+  border-radius: 7px;
+  background: #fff;
+  color: #372527;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.print-button svg {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+}
+
+.print-button:focus-visible {
+  outline: 3px solid #af7623;
+  outline-offset: 3px;
+}
+
+@page {
+  margin: 0;
+}
+
+@media print {
+  html,
+  body {
+    width: auto !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #fff !important;
+    color: #000 !important;
+  }
+
+  body.printing > :not(#print-receipt) {
+    display: none !important;
+  }
+
+  body.printing #print-receipt {
+    display: block !important;
+    width: min(var(--thermal-content-width), var(--thermal-paper-width), 100%);
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0;
+    overflow-wrap: anywhere;
+    color: #000;
+    background: #fff;
+    font-family: Arial, sans-serif;
+    font-size: 8.5pt;
+    line-height: 1.28;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  #print-receipt:lang(te) {
+    font-family: "Noto Sans Telugu", sans-serif;
+    line-height: 1.5;
+  }
+
+  .receipt-header {
+    position: static;
+    z-index: auto;
+    margin: 0 0 2mm;
+    border: 0;
+    color: #000;
+    background: #fff;
+    text-align: center;
+  }
+
+  .receipt-brand {
+    margin: 0 0 1mm;
+    font-family: Arial, sans-serif;
+    font-size: 13pt;
+    font-weight: 700;
+    letter-spacing: 0.4mm;
+  }
+
+  .receipt-association,
+  .receipt-subtitle,
+  .receipt-title {
+    margin: 0 0 1mm;
+    font-size: 8.5pt;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+  }
+
+  .receipt-title {
+    margin-top: 2mm;
+    font-size: 10pt;
+  }
+
+  .receipt-separator {
+    margin: 1.5mm 0;
+    border: 0;
+    border-top: 0.25mm dashed #000;
+  }
+
+  .receipt-field {
+    margin: 0 0 1.5mm;
+    overflow-wrap: anywhere;
+    word-break: normal;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .receipt-label {
+    display: block;
+    font-size: 7.5pt;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+  }
+
+  .receipt-value {
+    display: block;
+    overflow-wrap: anywhere;
+    word-break: normal;
+  }
+
+  .receipt-field--key .receipt-value {
+    font-size: 11pt;
+    font-weight: 700;
+  }
+
+  .receipt-field--name .receipt-value {
+    font-size: 12pt;
+  }
+
+  .receipt-footer {
+    margin: 2mm 0 0;
+    text-align: center;
+    font-size: 7.5pt;
+    overflow-wrap: anywhere;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .print-button,
+  .table-wrap,
+  .voter,
+  body.printing > header,
+  body.printing > footer {
+    display: none !important;
+  }
+}

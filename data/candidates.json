@@ -10,8 +10,8 @@
       "en": "President"
     },
     "category": "leadership",
-    "phone": "",
-    "photo": "assets/candidates/candidate-01.jpg",
+    "phone": "9848786878",
+    "photo": "assets/kasireddyranireddy.png",
     "isLeadership": true,
     "displayOrder": 1
   },
@@ -19,15 +19,15 @@
     "id": 2,
     "name": {
       "te": "నరహరి లక్ష్మారెడ్డి గారు",
-      "en": "Narahari Lakshma Reddy"
+      "en": "Narahari Laxma Reddy"
     },
     "designation": {
       "te": "ప్రధాన కార్యదర్శిగా",
       "en": "General Secretary"
     },
     "category": "leadership",
-    "phone": "",
-    "photo": "assets/candidates/candidate-02.jpg",
+    "phone": "9490126366",
+    "photo": "assets/naraharilaxmareddy.png",
     "isLeadership": true,
     "displayOrder": 2
   },
@@ -42,8 +42,8 @@
       "en": "Treasurer"
     },
     "category": "leadership",
-    "phone": "",
-    "photo": "assets/candidates/candidate-03.jpg",
+    "phone": "9963220222",
+    "photo": "assets/EdamaJaganmohanReddy.png",
     "isLeadership": true,
     "displayOrder": 3
   },
@@ -51,14 +51,14 @@
     "id": 4,
     "name": {
       "te": "కూర మహిపాల్ రెడ్డి",
-      "en": "Koora Mahipal Reddy"
+      "en": "Kura Mahipal Reddy"
     },
     "designation": {
       "te": "ఉపాధ్యక్షులుగా",
       "en": "Vice Presidents"
     },
     "category": "vice",
-    "phone": "",
+    "phone": "9000774865",
     "photo": "assets/candidates/candidate-04.jpg",
     "isLeadership": false,
     "displayOrder": 4
@@ -74,7 +74,7 @@
       "en": "Vice Presidents"
     },
     "category": "vice",
-    "phone": "",
+    "phone": "9989796768",
     "photo": "assets/candidates/candidate-05.jpg",
     "isLeadership": false,
     "displayOrder": 5
@@ -91,7 +91,7 @@
     },
     "category": "vice",
     "phone": "",
-    "photo": "assets/candidates/candidate-06.jpg",
+    "photo": "assets/balakrishnareddy.png",
     "isLeadership": false,
     "displayOrder": 6
   },
@@ -122,7 +122,7 @@
       "en": "Woman Vice President"
     },
     "category": "womanVice",
-    "phone": "",
+    "phone": "9052763444",
     "photo": "assets/candidates/candidate-08.jpg",
     "isLeadership": false,
     "displayOrder": 8
@@ -138,8 +138,8 @@
       "en": "Secretaries"
     },
     "category": "secretaries",
-    "phone": "",
-    "photo": "assets/candidates/candidate-09.jpg",
+    "phone": "9866577290",
+    "photo": "assets/ramanareddy.png",
     "isLeadership": false,
     "displayOrder": 9
   },
@@ -154,7 +154,7 @@
       "en": "Secretaries"
     },
     "category": "secretaries",
-    "phone": "",
+    "phone": "9704714111",
     "photo": "assets/candidates/candidate-10.jpg",
     "isLeadership": false,
     "displayOrder": 10
@@ -170,7 +170,7 @@
       "en": "Secretaries"
     },
     "category": "secretaries",
-    "phone": "",
+    "phone": "7997262639",
     "photo": "assets/candidates/candidate-11.jpg",
     "isLeadership": false,
     "displayOrder": 11
@@ -179,15 +179,15 @@
     "id": 12,
     "name": {
       "te": "గూడా అశోక్ రెడ్డి",
-      "en": "Gooda Ashok Reddy"
+      "en": "Guda Ashok Reddy"
     },
     "designation": {
       "te": "కార్యదర్శులుగా",
       "en": "Secretaries"
     },
     "category": "secretaries",
-    "phone": "",
-    "photo": "assets/candidates/candidate-12.jpg",
+    "phone": "9866644432",
+    "photo": "assets/gudaashokreddy.png",
     "isLeadership": false,
     "displayOrder": 12
   },
@@ -218,7 +218,7 @@
       "en": "Executive Committee Members"
     },
     "category": "executive",
-    "phone": "",
+    "phone": "9000513338",
     "photo": "assets/candidates/candidate-14.jpg",
     "isLeadership": false,
     "displayOrder": 14
@@ -234,7 +234,7 @@
       "en": "Executive Committee Members"
     },
     "category": "executive",
-    "phone": "",
+    "phone": "9640866669",
     "photo": "assets/candidates/candidate-15.jpg",
     "isLeadership": false,
     "displayOrder": 15
@@ -250,7 +250,7 @@
       "en": "Executive Committee Members"
     },
     "category": "executive",
-    "phone": "",
+    "phone": "9701712852",
     "photo": "assets/candidates/candidate-16.jpg",
     "isLeadership": false,
     "displayOrder": 16
@@ -298,7 +298,7 @@
       "en": "Executive Committee Members"
     },
     "category": "executive",
-    "phone": "",
+    "phone": "9866537324",
     "photo": "assets/candidates/candidate-19.jpg",
     "isLeadership": false,
     "displayOrder": 19
@@ -362,7 +362,7 @@
       "en": "Women Executive Committee Members"
     },
     "category": "womenExecutive",
-    "phone": "",
+    "phone": "7997168886",
     "photo": "assets/candidates/candidate-23.jpg",
     "isLeadership": false,
     "displayOrder": 23
