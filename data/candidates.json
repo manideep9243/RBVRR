@@ -1,0 +1,370 @@
+[
+  {
+    "id": 1,
+    "name": {
+      "te": "కసిరెడ్డి రాణి రెడ్డి గారు",
+      "en": "Kasireddy Rani Reddy"
+    },
+    "designation": {
+      "te": "అధ్యక్షరాలుగా",
+      "en": "President"
+    },
+    "category": "leadership",
+    "phone": "",
+    "photo": "assets/candidates/candidate-01.jpg",
+    "isLeadership": true,
+    "displayOrder": 1
+  },
+  {
+    "id": 2,
+    "name": {
+      "te": "నరహరి లక్ష్మారెడ్డి గారు",
+      "en": "Narahari Lakshma Reddy"
+    },
+    "designation": {
+      "te": "ప్రధాన కార్యదర్శిగా",
+      "en": "General Secretary"
+    },
+    "category": "leadership",
+    "phone": "",
+    "photo": "assets/candidates/candidate-02.jpg",
+    "isLeadership": true,
+    "displayOrder": 2
+  },
+  {
+    "id": 3,
+    "name": {
+      "te": "ఎడమ జగన్మోహన్ రెడ్డి గారు",
+      "en": "Edama Jaganmohan Reddy"
+    },
+    "designation": {
+      "te": "కోశాధికారిగా",
+      "en": "Treasurer"
+    },
+    "category": "leadership",
+    "phone": "",
+    "photo": "assets/candidates/candidate-03.jpg",
+    "isLeadership": true,
+    "displayOrder": 3
+  },
+  {
+    "id": 4,
+    "name": {
+      "te": "కూర మహిపాల్ రెడ్డి",
+      "en": "Koora Mahipal Reddy"
+    },
+    "designation": {
+      "te": "ఉపాధ్యక్షులుగా",
+      "en": "Vice Presidents"
+    },
+    "category": "vice",
+    "phone": "",
+    "photo": "assets/candidates/candidate-04.jpg",
+    "isLeadership": false,
+    "displayOrder": 4
+  },
+  {
+    "id": 5,
+    "name": {
+      "te": "చింతల శ్రీనివాస్ రెడ్డి",
+      "en": "Chinthala Srinivas Reddy"
+    },
+    "designation": {
+      "te": "ఉపాధ్యక్షులుగా",
+      "en": "Vice Presidents"
+    },
+    "category": "vice",
+    "phone": "",
+    "photo": "assets/candidates/candidate-05.jpg",
+    "isLeadership": false,
+    "displayOrder": 5
+  },
+  {
+    "id": 6,
+    "name": {
+      "te": "ముదిగంటి బాలకృష్ణారెడ్డి",
+      "en": "Mudiganti Balakrishna Reddy"
+    },
+    "designation": {
+      "te": "ఉపాధ్యక్షులుగా",
+      "en": "Vice Presidents"
+    },
+    "category": "vice",
+    "phone": "",
+    "photo": "assets/candidates/candidate-06.jpg",
+    "isLeadership": false,
+    "displayOrder": 6
+  },
+  {
+    "id": 7,
+    "name": {
+      "te": "ఏనుగు తిరుపతిరెడ్డి",
+      "en": "Enugu Tirupathi Reddy"
+    },
+    "designation": {
+      "te": "ఉపాధ్యక్షులుగా",
+      "en": "Vice Presidents"
+    },
+    "category": "vice",
+    "phone": "",
+    "photo": "assets/candidates/candidate-07.jpg",
+    "isLeadership": false,
+    "displayOrder": 7
+  },
+  {
+    "id": 8,
+    "name": {
+      "te": "పిన్నింటి సంగీత గారు",
+      "en": "Pinninti Sangeetha"
+    },
+    "designation": {
+      "te": "మహిళా ఉపాధ్యక్షురాలుగా",
+      "en": "Woman Vice President"
+    },
+    "category": "womanVice",
+    "phone": "",
+    "photo": "assets/candidates/candidate-08.jpg",
+    "isLeadership": false,
+    "displayOrder": 8
+  },
+  {
+    "id": 9,
+    "name": {
+      "te": "గుడిపాటి రమణారెడ్డి",
+      "en": "Gudipati Ramana Reddy"
+    },
+    "designation": {
+      "te": "కార్యదర్శులుగా",
+      "en": "Secretaries"
+    },
+    "category": "secretaries",
+    "phone": "",
+    "photo": "assets/candidates/candidate-09.jpg",
+    "isLeadership": false,
+    "displayOrder": 9
+  },
+  {
+    "id": 10,
+    "name": {
+      "te": "వంగల సంతోష్ రెడ్డి",
+      "en": "Vangala Santhosh Reddy"
+    },
+    "designation": {
+      "te": "కార్యదర్శులుగా",
+      "en": "Secretaries"
+    },
+    "category": "secretaries",
+    "phone": "",
+    "photo": "assets/candidates/candidate-10.jpg",
+    "isLeadership": false,
+    "displayOrder": 10
+  },
+  {
+    "id": 11,
+    "name": {
+      "te": "చాడ చంద్రశేఖర్ రెడ్డి",
+      "en": "Chada Chandrashekar Reddy"
+    },
+    "designation": {
+      "te": "కార్యదర్శులుగా",
+      "en": "Secretaries"
+    },
+    "category": "secretaries",
+    "phone": "",
+    "photo": "assets/candidates/candidate-11.jpg",
+    "isLeadership": false,
+    "displayOrder": 11
+  },
+  {
+    "id": 12,
+    "name": {
+      "te": "గూడా అశోక్ రెడ్డి",
+      "en": "Gooda Ashok Reddy"
+    },
+    "designation": {
+      "te": "కార్యదర్శులుగా",
+      "en": "Secretaries"
+    },
+    "category": "secretaries",
+    "phone": "",
+    "photo": "assets/candidates/candidate-12.jpg",
+    "isLeadership": false,
+    "displayOrder": 12
+  },
+  {
+    "id": 13,
+    "name": {
+      "te": "చింతల లతా రెడ్డి గారు",
+      "en": "Chinthala Latha Reddy"
+    },
+    "designation": {
+      "te": "మహిళా కార్యదర్శిగా",
+      "en": "Woman Secretary"
+    },
+    "category": "womanSecretary",
+    "phone": "",
+    "photo": "assets/candidates/candidate-13.jpg",
+    "isLeadership": false,
+    "displayOrder": 13
+  },
+  {
+    "id": 14,
+    "name": {
+      "te": "గంకిడి శ్రీనివాస్ రెడ్డి",
+      "en": "Gankidi Srinivas Reddy"
+    },
+    "designation": {
+      "te": "కార్యవర్గ సభ్యులుగా",
+      "en": "Executive Committee Members"
+    },
+    "category": "executive",
+    "phone": "",
+    "photo": "assets/candidates/candidate-14.jpg",
+    "isLeadership": false,
+    "displayOrder": 14
+  },
+  {
+    "id": 15,
+    "name": {
+      "te": "నందికొండ వెంకటరెడ్డి",
+      "en": "Nandikonda Venkat Reddy"
+    },
+    "designation": {
+      "te": "కార్యవర్గ సభ్యులుగా",
+      "en": "Executive Committee Members"
+    },
+    "category": "executive",
+    "phone": "",
+    "photo": "assets/candidates/candidate-15.jpg",
+    "isLeadership": false,
+    "displayOrder": 15
+  },
+  {
+    "id": 16,
+    "name": {
+      "te": "మర్రి రాజి రెడ్డి",
+      "en": "Marri Raji Reddy"
+    },
+    "designation": {
+      "te": "కార్యవర్గ సభ్యులుగా",
+      "en": "Executive Committee Members"
+    },
+    "category": "executive",
+    "phone": "",
+    "photo": "assets/candidates/candidate-16.jpg",
+    "isLeadership": false,
+    "displayOrder": 16
+  },
+  {
+    "id": 17,
+    "name": {
+      "te": "రూపిరెడ్డి స్కైలాబ్ సత్యనారాయణ రెడ్డి",
+      "en": "Rupireddy Skylab Satyanarayana Reddy"
+    },
+    "designation": {
+      "te": "కార్యవర్గ సభ్యులుగా",
+      "en": "Executive Committee Members"
+    },
+    "category": "executive",
+    "phone": "",
+    "photo": "assets/candidates/candidate-17.jpg",
+    "isLeadership": false,
+    "displayOrder": 17
+  },
+  {
+    "id": 18,
+    "name": {
+      "te": "పన్యాల శ్యాంసుందర్ రెడ్డి",
+      "en": "Panyala Shyamsundar Reddy"
+    },
+    "designation": {
+      "te": "కార్యవర్గ సభ్యులుగా",
+      "en": "Executive Committee Members"
+    },
+    "category": "executive",
+    "phone": "",
+    "photo": "assets/candidates/candidate-18.jpg",
+    "isLeadership": false,
+    "displayOrder": 18
+  },
+  {
+    "id": 19,
+    "name": {
+      "te": "జున్నుతుల శంకర్ రెడ్డి",
+      "en": "Junnuthula Shankar Reddy"
+    },
+    "designation": {
+      "te": "కార్యవర్గ సభ్యులుగా",
+      "en": "Executive Committee Members"
+    },
+    "category": "executive",
+    "phone": "",
+    "photo": "assets/candidates/candidate-19.jpg",
+    "isLeadership": false,
+    "displayOrder": 19
+  },
+  {
+    "id": 20,
+    "name": {
+      "te": "ముదిగంటి శ్యాంసుందర్ రెడ్డి",
+      "en": "Mudiganti Shyamsundar Reddy"
+    },
+    "designation": {
+      "te": "కార్యవర్గ సభ్యులుగా",
+      "en": "Executive Committee Members"
+    },
+    "category": "executive",
+    "phone": "",
+    "photo": "assets/candidates/candidate-20.jpg",
+    "isLeadership": false,
+    "displayOrder": 20
+  },
+  {
+    "id": 21,
+    "name": {
+      "te": "లంబు రాజేందర్ రెడ్డి గారు",
+      "en": "Lambu Rajender Reddy"
+    },
+    "designation": {
+      "te": "కార్యవర్గ సభ్యులుగా",
+      "en": "Executive Committee Members"
+    },
+    "category": "executive",
+    "phone": "",
+    "photo": "assets/candidates/candidate-21.jpg",
+    "isLeadership": false,
+    "displayOrder": 21
+  },
+  {
+    "id": 22,
+    "name": {
+      "te": "రెడ్డి చైత్ర సుధీర రెడ్డి",
+      "en": "Reddy Chaithra Sudheera Reddy"
+    },
+    "designation": {
+      "te": "మహిళా కార్యవర్గ సభ్యులు",
+      "en": "Women Executive Committee Members"
+    },
+    "category": "womenExecutive",
+    "phone": "",
+    "photo": "assets/candidates/candidate-22.jpg",
+    "isLeadership": false,
+    "displayOrder": 22
+  },
+  {
+    "id": 23,
+    "name": {
+      "te": "సోమిరెడ్డి కరుణ గారు",
+      "en": "Somireddy Karuna"
+    },
+    "designation": {
+      "te": "మహిళా కార్యవర్గ సభ్యులు",
+      "en": "Women Executive Committee Members"
+    },
+    "category": "womenExecutive",
+    "phone": "",
+    "photo": "assets/candidates/candidate-23.jpg",
+    "isLeadership": false,
+    "displayOrder": 23
+  }
+]

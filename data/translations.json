@@ -1,0 +1,206 @@
+{
+  "leadership": {
+    "te": "ప్రధాన అభ్యర్థులు",
+    "en": "Main Leadership Candidates"
+  },
+  "vice": {
+    "te": "ఉపాధ్యక్షులుగా",
+    "en": "Vice Presidents"
+  },
+  "womanVice": {
+    "te": "మహిళా ఉపాధ్యక్షురాలుగా",
+    "en": "Woman Vice President"
+  },
+  "secretaries": {
+    "te": "కార్యదర్శులుగా",
+    "en": "Secretaries"
+  },
+  "womanSecretary": {
+    "te": "మహిళా కార్యదర్శిగా",
+    "en": "Woman Secretary"
+  },
+  "executive": {
+    "te": "కార్యవర్గ సభ్యులుగా",
+    "en": "Executive Committee Members"
+  },
+  "womenExecutive": {
+    "te": "మహిళా కార్యవర్గ సభ్యులు",
+    "en": "Women Executive Committee Members"
+  },
+  "president": {
+    "te": "అధ్యక్షరాలుగా",
+    "en": "President"
+  },
+  "general": {
+    "te": "ప్రధాన కార్యదర్శిగా",
+    "en": "General Secretary"
+  },
+  "treasurer": {
+    "te": "కోశాధికారిగా",
+    "en": "Treasurer"
+  },
+  "title": {
+    "te": "రాజా బహదూర్ వెంకట రామారెడ్డి",
+    "en": "Raja Bahadur Venkata Rama Reddy"
+  },
+  "subtitle": {
+    "te": "ఉమ్మడి కరీంనగర్ జిల్లా రెడ్డి సంక్షేమ సంఘం ఎన్నికలు",
+    "en": "United Karimnagar District Reddy Welfare Association Elections"
+  },
+  "panel": {
+    "te": "కసిరెడ్డి రాణి రెడ్డి - నరహరి లక్ష్మారెడ్డి ప్యానల్",
+    "en": "Kasireddy Rani Reddy - Narahari Lakshma Reddy Panel"
+  },
+  "home": {
+    "te": "హోమ్",
+    "en": "Home"
+  },
+  "candidates": {
+    "te": "మా అభ్యర్థులు",
+    "en": "Our Candidates"
+  },
+  "voters": {
+    "te": "ఓటరు జాబితా",
+    "en": "Voter List"
+  },
+  "election": {
+    "te": "ఎన్నికల సమాచారం",
+    "en": "Election Information"
+  },
+  "about": {
+    "te": "మా గురించి",
+    "en": "About Us"
+  },
+  "contact": {
+    "te": "సంప్రదించండి",
+    "en": "Contact Us"
+  },
+  "privacy": {
+    "te": "గోప్యతా విధానం",
+    "en": "Privacy Policy"
+  },
+  "heroSearch": {
+    "te": "ఓటరు జాబితాలో మీ పేరు వెతకండి",
+    "en": "Search Voter List"
+  },
+  "searchTitle": {
+    "te": "ఓటరు జాబితాలో వెతకండి",
+    "en": "Search Voter List"
+  },
+  "by": {
+    "te": "వెతకవలసిన వివరాలు",
+    "en": "Search By"
+  },
+  "all": {
+    "te": "అన్ని వివరాలు",
+    "en": "All Attributes"
+  },
+  "serial": {
+    "te": "క్రమ సంఖ్య",
+    "en": "S.No"
+  },
+  "memberId": {
+    "te": "సభ్యత్వ గుర్తింపు సంఖ్య",
+    "en": "ID No."
+  },
+  "memberName": {
+    "te": "సభ్యుని పేరు",
+    "en": "Name Of the Member"
+  },
+  "relation": {
+    "te": "తండ్రి / భర్త పేరు",
+    "en": "s/o. / w/o."
+  },
+  "address": {
+    "te": "నివాస చిరునామా",
+    "en": "Address-1(own)"
+  },
+  "phone": {
+    "te": "మొబైల్ నంబర్",
+    "en": "Mobile Number"
+  },
+  "cell": {
+    "te": "మొబైల్ నంబర్",
+    "en": "Cell No."
+  },
+  "search": {
+    "te": "వెతకండి",
+    "en": "Search"
+  },
+  "clear": {
+    "te": "తొలగించండి",
+    "en": "Clear"
+  },
+  "results": {
+    "te": "మొత్తం ఫలితాలు",
+    "en": "Total Results"
+  },
+  "none": {
+    "te": "వివరాలు కనుగొనబడలేదు",
+    "en": "No Records Found"
+  },
+  "previous": {
+    "te": "మునుపటి",
+    "en": "Previous"
+  },
+  "next": {
+    "te": "తదుపరి",
+    "en": "Next"
+  },
+  "loading": {
+    "te": "లోడ్ అవుతోంది",
+    "en": "Loading"
+  },
+  "error": {
+    "te": "సమాచారం లోడ్ కాలేదు. మళ్లీ ప్రయత్నించండి.",
+    "en": "Unable to load data. Please try again."
+  },
+  "placeholder": {
+    "te": "వెతకవలసిన వివరాలు నమోదు చేయండి",
+    "en": "Enter search details"
+  },
+  "prompt": {
+    "te": "ఫలితాల కోసం వివరాలు నమోదు చేయండి.",
+    "en": "Enter a query to see matching records."
+  },
+  "empty": {
+    "te": "అధీకృత ఓటరు జాబితా ఇంకా అందుబాటులో లేదు.",
+    "en": "The authorized voter list is not yet available."
+  },
+  "pending": {
+    "te": "ఇంకా అందించలేదు",
+    "en": "Not yet provided"
+  },
+  "portrait": {
+    "te": "చిత్రం ఇంకా అందుబాటులో లేదు",
+    "en": "Portrait not yet available"
+  },
+  "voteInfo": {
+    "te": "ఎన్నికల తేదీ, సమయం, వేదిక అధికారికంగా నిర్ధారించిన తర్వాత ఇక్కడ అందించబడతాయి.",
+    "en": "Election date, time and venue will be added after official confirmation."
+  },
+  "instructions": {
+    "te": "ఓటు వేయడానికి ముందు అధికారిక ఎన్నికల సూచనలు మరియు మీ సభ్యత్వ వివరాలను పరిశీలించండి.",
+    "en": "Before voting, check official election instructions and your membership details."
+  },
+  "aboutText": {
+    "te": "ఈ వెబ్‌సైట్ ప్యానల్ అభ్యర్థుల వివరాలు మరియు ఎన్నికల సమాచారాన్ని అందిస్తుంది.",
+    "en": "This website presents panel candidates and election information."
+  },
+  "contactText": {
+    "te": "అధికారిక సంప్రదింపు వివరాలు అందిన తర్వాత ఇక్కడ ప్రచురించబడతాయి.",
+    "en": "Official contact details will be published when supplied."
+  },
+  "privacyText": {
+    "te": "భాష ఎంపిక మాత్రమే మీ బ్రౌజర్‌లో నిల్వ అవుతుంది. శోధన వివరాలు నిల్వ చేయబడవు. అధీకృత ఓటరు వివరాలు మాత్రమే ప్రచురించాలి. స్టాటిక్ JSON ఫైళ్లు ఎవరైనా డౌన్‌లోడ్ చేయవచ్చు.",
+    "en": "Only your language preference is stored in your browser. Search queries are not stored. Only authorized voter records should be published. Static JSON files can be downloaded by anyone."
+  },
+  "footer": {
+    "te": "RBVRR కరీంనగర్ ఎన్నికలు",
+    "en": "RBVRR Karimnagar Elections"
+  },
+  "menu": {
+    "te": "మెను",
+    "en": "Menu"
+  }
+}
