@@ -59,7 +59,7 @@
     },
     "category": "vice",
     "phone": "9000774865",
-    "photo": "assets/candidates/candidate-04.jpg",
+    "photo": "assets/KuraMahipalReddy.png",
     "isLeadership": false,
     "displayOrder": 4
   },
@@ -75,7 +75,7 @@
     },
     "category": "vice",
     "phone": "9989796768",
-    "photo": "assets/candidates/candidate-05.jpg",
+    "photo": "assets/ChinthalaSrinivasReddy.png",
     "isLeadership": false,
     "displayOrder": 5
   },
@@ -107,7 +107,7 @@
     },
     "category": "vice",
     "phone": "",
-    "photo": "assets/candidates/candidate-07.jpg",
+    "photo": "assets/EnuguTirupathiReddy.png",
     "isLeadership": false,
     "displayOrder": 7
   },
@@ -123,7 +123,7 @@
     },
     "category": "womanVice",
     "phone": "9052763444",
-    "photo": "assets/candidates/candidate-08.jpg",
+    "photo": "assets/PinnintiSangeetha.png",
     "isLeadership": false,
     "displayOrder": 8
   },
@@ -171,7 +171,7 @@
     },
     "category": "secretaries",
     "phone": "7997262639",
-    "photo": "assets/candidates/candidate-11.jpg",
+    "photo": "assets/ChadaChandrashekarReddy.png",
     "isLeadership": false,
     "displayOrder": 11
   },
@@ -219,7 +219,7 @@
     },
     "category": "executive",
     "phone": "9000513338",
-    "photo": "assets/candidates/candidate-14.jpg",
+    "photo": "assets/GankidiSrinivasReddy.png",
     "isLeadership": false,
     "displayOrder": 14
   },
@@ -251,7 +251,7 @@
     },
     "category": "executive",
     "phone": "9701712852",
-    "photo": "assets/candidates/candidate-16.jpg",
+    "photo": "assets/MarriRajiReddy.png",
     "isLeadership": false,
     "displayOrder": 16
   },
@@ -267,7 +267,7 @@
     },
     "category": "executive",
     "phone": "",
-    "photo": "assets/candidates/candidate-17.jpg",
+    "photo": "assets/RupireddySkylabSatyanarayanaReddy.png",
     "isLeadership": false,
     "displayOrder": 17
   },
@@ -347,7 +347,7 @@
     },
     "category": "womenExecutive",
     "phone": "",
-    "photo": "assets/candidates/candidate-22.jpg",
+    "photo": "assets/ReddyChaithraSudheeraReddy.png",
     "isLeadership": false,
     "displayOrder": 22
   },

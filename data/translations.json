@@ -192,8 +192,12 @@
     "en": "Portrait not yet available"
   },
   "voteInfo": {
-    "te": "ఎన్నికల తేదీ, సమయం, వేదిక అధికారికంగా నిర్ధారించిన తర్వాత ఇక్కడ అందించబడతాయి.",
-    "en": "Election date, time and venue will be added after official confirmation."
+    "te": "ఎన్నికల తేదీ: 25 డిసెంబర్ 2026, శుక్రవారం. సమయం: ఉదయం 8 గంటల నుండి సాయంత్రం 5 గంటల వరకు.",
+    "en": "Election date: Friday, 25 December 2026. Time: 8:00 AM to 5:00 PM."
+  },
+  "voteLocation": {
+    "te": "వేదిక: RBVRR రెడ్డి ఫంక్షన్ హాల్ - రెడ్డి కన్వెన్షన్ సెంటర్",
+    "en": "Location: RBVRR Reddy Function Hall - Reddy Convention Center"
   },
   "instructions": {
     "te": "ఓటు వేయడానికి ముందు అధికారిక ఎన్నికల సూచనలు మరియు మీ సభ్యత్వ వివరాలను పరిశీలించండి.",
