@@ -90,7 +90,7 @@
       "en": "Vice Presidents"
     },
     "category": "vice",
-    "phone": "",
+    "phone": "9177277277",
     "photo": "assets/balakrishnareddy.png",
     "isLeadership": false,
     "displayOrder": 6
@@ -155,7 +155,7 @@
     },
     "category": "secretaries",
     "phone": "9704714111",
-    "photo": "assets/candidates/candidate-10.jpg",
+    "photo": "assets/VangalaSanthoshReddy.png",
     "isLeadership": false,
     "displayOrder": 10
   },
@@ -194,8 +194,8 @@
   {
     "id": 13,
     "name": {
-      "te": "చింతల లతా రెడ్డి గారు",
-      "en": "Chinthala Latha Reddy"
+      "te": "చింతిరెడ్డి లతా రెడ్డి",
+      "en": "Chinthireddy Latha Reddy"
     },
     "designation": {
       "te": "మహిళా కార్యదర్శిగా",
@@ -203,7 +203,7 @@
     },
     "category": "womanSecretary",
     "phone": "",
-    "photo": "assets/candidates/candidate-13.jpg",
+    "photo": "assets/ChinthireddyLathaReddy.png",
     "isLeadership": false,
     "displayOrder": 13
   },
@@ -235,7 +235,7 @@
     },
     "category": "executive",
     "phone": "9640866669",
-    "photo": "assets/candidates/candidate-15.jpg",
+    "photo": "assets/NandikondaVenkatReddy.png",
     "isLeadership": false,
     "displayOrder": 15
   },
@@ -282,8 +282,8 @@
       "en": "Executive Committee Members"
     },
     "category": "executive",
-    "phone": "",
-    "photo": "assets/candidates/candidate-18.jpg",
+    "phone": "9440076491",
+    "photo": "assets/placeholder.svg",
     "isLeadership": false,
     "displayOrder": 18
   },
@@ -299,7 +299,7 @@
     },
     "category": "executive",
     "phone": "9866537324",
-    "photo": "assets/candidates/candidate-19.jpg",
+    "photo": "assets/JunnuthulaShankarReddy.png",
     "isLeadership": false,
     "displayOrder": 19
   },
@@ -314,8 +314,8 @@
       "en": "Executive Committee Members"
     },
     "category": "executive",
-    "phone": "",
-    "photo": "assets/candidates/candidate-20.jpg",
+    "phone": "8978966636",
+    "photo": "assets/MudigantiShyamsundarReddy.png",
     "isLeadership": false,
     "displayOrder": 20
   },
@@ -331,7 +331,7 @@
     },
     "category": "executive",
     "phone": "",
-    "photo": "assets/candidates/candidate-21.jpg",
+    "photo": "assets/LambuRajenderReddy.png",
     "isLeadership": false,
     "displayOrder": 21
   },
@@ -362,8 +362,8 @@
       "en": "Women Executive Committee Members"
     },
     "category": "womenExecutive",
-    "phone": "7997168886",
-    "photo": "assets/candidates/candidate-23.jpg",
+    "phone": "9912776686",
+    "photo": "assets/SomireddyKaruna.png",
     "isLeadership": false,
     "displayOrder": 23
   }
