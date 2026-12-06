@@ -199,6 +199,14 @@
     "te": "వేదిక: RBVRR రెడ్డి ఫంక్షన్ హాల్ - రెడ్డి కన్వెన్షన్ సెంటర్",
     "en": "Location: RBVRR Reddy Function Hall - Reddy Convention Center"
   },
+  "mapDirections": {
+    "te": "Google మ్యాప్స్‌లో వేదిక దిశలను తెరవండి",
+    "en": "Open venue directions in Google Maps"
+  },
+  "disclaimer": {
+    "te": "గమనిక: ఇది రాజా బహదూర్ వెంకట రామారెడ్డి (RBVRR) ఉమ్మడి కరీంనగర్ జిల్లా రెడ్డి సంక్షేమ సంఘం అధికారిక వెబ్‌సైట్ కాదు. ఇది కేవలం కసిరెడ్డి రాణి రెడ్డి - నరహరి లక్ష్మారెడ్డి ప్యానల్ యొక్క అధికారిక వెబ్‌సైట్ మాత్రమే. ఈ వెబ్‌సైట్‌లోని సమాచారం పూర్తిగా ప్యానల్ సభ్యులు అందించిన వివరాల ఆధారంగా రూపొందించబడింది.",
+    "en": "Disclaimer: This is not the official website of the Raja Bahadur Venkata Rama Reddy (RBVRR) United Karimnagar District Reddy Welfare Association. This is exclusively the official website of the Kasireddy Rani Reddy - Narahari Lakshma Reddy Panel. All information published on this website is based solely on the details provided by the panel members."
+  },
   "instructions": {
     "te": "ఓటు వేయడానికి ముందు అధికారిక ఎన్నికల సూచనలు మరియు మీ సభ్యత్వ వివరాలను పరిశీలించండి.",
     "en": "Before voting, check official election instructions and your membership details."

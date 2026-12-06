@@ -23,6 +23,7 @@
     </div>
   </header>
   <section class="hero">
+    <marquee><b> రాజా బహదూర్ వెంకట రామారెడ్డి ఆశయాల స్ఫూర్తితో – ఐక్యత, సేవ, సంక్షేమం, అభివృద్ధి లక్ష్యాలుగా ముందుకు సాగుదాం! ఉమ్మడి కరీంనగర్ జిల్లా రెడ్డి సంక్షేమ సంఘం ఎన్నికలకు స్వాగతం. ఐక్యతే మన బలం – సేవే మన లక్ష్యం – సంక్షేమమే మన ధ్యేయం! కసిరెడ్డి రాణి రెడ్డి - నరహరి లక్ష్మారెడ్డి ప్యానల్‌లోని 23 మంది అభ్యర్థులకు మీ అమూల్యమైన ఓటు వేసి గెలిపించవలసిందిగా మనవి. </b></marquee>
     <div class="portrait"><img src="assets/raja-bahadur.jpg" alt="" onerror="this.onerror=null;this.src='assets/RBVRR.png'"></div>
     <h1 data-i18n="title">రాజా బహదూర్ వెంకట రామారెడ్డి</h1>
     <h2 data-i18n="subtitle">ఉమ్మడి కరీంనగర్ జిల్లా రెడ్డి సంక్షేమ సంఘం ఎన్నికలు</h2>
@@ -33,9 +34,13 @@
     <div id="candidate-list" aria-live="polite"><span data-i18n="loading">లోడ్ అవుతోంది</span></div>
     <section class="info" id="election">
       <h2 data-i18n="election">ఎన్నికల సమాచారం</h2>
-      <p data-i18n="voteInfo">ఎన్నికల తేదీ: 25 డిసెంబర్ 2026, శుక్రవారం. సమయం: ఉదయం 8 గంటల నుండి సాయంత్రం 5 గంటల వరకు.</p>
-      <p><a href="https://share.google/jZhZRDvoVIJ6RtDwV" target="_blank" rel="noopener noreferrer" data-i18n="voteLocation">వేదిక: RBVRR రెడ్డి ఫంక్షన్ హాల్ - రెడ్డి కన్వెన్షన్ సెంటర్</a></p>
-      <p data-i18n="instructions">ఓటు వేయడానికి ముందు అధికారిక ఎన్నికల సూచనలు మరియు మీ సభ్యత్వ వివరాలను పరిశీలించండి.</p>
+      <marquee class="election-marquee"><b data-i18n="voteInfo">ఎన్నికల తేదీ: 25 డిసెంబర్ 2026, శుక్రవారం. సమయం: ఉదయం 8 గంటల నుండి సాయంత్రం 5 గంటల వరకు.</b></marquee>
+      <p class="map-link-row">
+        <a class="map-link" href="https://share.google/jZhZRDvoVIJ6RtDwV" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <span class="visually-hidden" data-i18n="mapDirections">Google మ్యాప్స్‌లో వేదిక దిశలను తెరవండి</span>
+        </a>
+      </p>
     </section>
     <section class="info" id="about">
       <h2 data-i18n="about">మా గురించి</h2>
@@ -50,7 +55,10 @@
       <p data-i18n="privacyText">భాష ఎంపిక మాత్రమే మీ బ్రౌజర్‌లో నిల్వ అవుతుంది. శోధన వివరాలు నిల్వ చేయబడవు. అధీకృత ఓటరు వివరాలు మాత్రమే ప్రచురించాలి. స్టాటిక్ JSON ఫైళ్లు ఎవరైనా డౌన్‌లోడ్ చేయవచ్చు.</p>
     </section>
   </main>
-  <footer><span data-i18n="footer">RBVRR కరీంనగర్ ఎన్నికలు</span> · <a href="index.html#privacy" data-i18n="privacy">గోప్యతా విధానం</a></footer>
+  <footer>
+    <marquee class="disclaimer-marquee"><span data-i18n="disclaimer">గమనిక: ఇది రాజా బహదూర్ వెంకట రామారెడ్డి (RBVRR) ఉమ్మడి కరీంనగర్ జిల్లా రెడ్డి సంక్షేమ సంఘం అధికారిక వెబ్‌సైట్ కాదు. ఇది కేవలం కసిరెడ్డి రాణి రెడ్డి - నరహరి లక్ష్మారెడ్డి ప్యానల్ యొక్క అధికారిక వెబ్‌సైట్ మాత్రమే. ఈ వెబ్‌సైట్‌లోని సమాచారం పూర్తిగా ప్యానల్ సభ్యులు అందించిన వివరాల ఆధారంగా రూపొందించబడింది.</span></marquee>
+    <span data-i18n="footer">RBVRR కరీంనగర్ ఎన్నికలు</span> · <a href="index.html#privacy" data-i18n="privacy">గోప్యతా విధానం</a>
+  </footer>
   <script type="module" src="js/candidates.js"></script>
 </body>
 </html>
